@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invest 11</title>
+    <link rel="stylesheet" href="/static/styles/estilo.css">
+    <link rel="shortcut icon" href="/static/assets/logo_guia.png" type="image/x-icon">
+</head>
+<body>
+    <div class="conteudo_index">
+
+        <div class="logo"> 
+            <img src="/static/assets/logo_invest_mini.png">
+        </div> 
+        
+        <div class="titulo"> Invest 11</div>
+
+        <div class="menu_nave">
+            <a href="#guia">Guia do Iniciante</a> 
+            <a href="#tesourodireto">Tesouro Direto</a>
+            <a href="#cdb">CDB</a>
+            <a href="#lci">LCI</a>
+            <a href="#lca">LCA</a>
+        </div>
+    </div>
+    
+
+    <div class="paginaguia">
+        <section id="guia">
+            <h1> Guia do Iniciante</h1>
+            <a class="" href="/static/assets/logo_invest_mini.png"></a>
+                <div class="bloco_conteudo">
+                    <div class="bloco1">
+                        <h2>Invest11</h2>
+                        <p>O Invest11 é a plataforma ideal tanto <br>para quem está começando sua jornada financeira.</p>
+                        <p>Independentemente da sua <br> abordagem de investimento, nosso compromisso é fornecer <br>informações 
+                        precisas para auxiliar <br>na sua jornada e garantir que você tenha as ferramentas e o conhecimento
+                        necessários para alcançar seus objetivos financeiros.</p>
+                        <p>Te auxiliamos a encontrar o melhor investimento, e que caiba em seus planos</p>
+                    </div>
+                    <div class="bloco2">
+                        <h2>Por dentro do Mercado</h2>
+                        <p>O mercado financeiro é o ambiente onde são negociados diversos tipos de <br>ativos financeiros,
+                        que são como "produtos" que as pessoas podem comprar<br> ou vender com o objetivo de obter 
+                        lucro ou rendimento ao longo do tempo.</p>
+                        <p>Esses ativos podem variar em natureza e características, mas basicamente são coisas em que as 
+                        pessoas podem investir dinheiro.</p>
+                    </div>
+                    <div class="bloco3">
+                        <h2>Tipos de Investimentos</h2>
+                        <h3>Renda Fixa</h3>
+                        <p>O investidor empresta dinheiro a instituições (governo ou empresas) e recebe juros como retorno.</p>
+                        <p><strong><h3>Exemplos:</h3></strong></p><p> Tesouro Direto, CDB, LCI e LCA.</p>
+                        <p><strong><h3>Características:</h3></strong></strong></p><p>
+                        Segurança e previsibilidade nos rendimentos.
+                        Ideal para perfis conservadores e objetivos de curto/médio prazo.</p>
+                    </div>
+                </div>
+        </section>
+        
+    </div>
+
+    <!-- Entrada de dados para o cálculo -->
+     <div class="paginarendafixa">
+        <div class="container">
+            <label for="valor-investido">Valor Investido: </label>
+            <input type="number" id="valor-investido" placeholder="R$ 1000,00">
+        </div>
+
+        <div class="container">
+            <label for="aporte-mensal">Aporte Mensal: </label>
+            <input type="number" id="aporte-mensal" placeholder="R$ 200,00">
+        </div>
+
+        <div class="container">
+            <label for="tempo-investimento">Tempo de Investimento (anos): </label>
+            <input type="number" id="tempo-investimento" placeholder="3 anos">
+        </div>
+
+        <button class= "botao" onclick="calcularRetorno()">Calcular Retorno</button>
+        
+    </div>
+
+    <div class="organizacao">
+    <div class="paginatesourodireto">
+        <section id="tesourodireto">
+            <h1>Tesouro Direto</h1>
+            <div class="card">
+            <div class="card1">
+                <div class="header">
+                    <img src="" alt="" class="">
+                    <h2>Banco Inter Prefixado 9,9%</h2>
+                </div>
+                <p class="subtitulo">por Banco Inter</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value">R$ 9.629,88</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value">9,90% a.a.</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Investimento mínimo</span>
+                        <span class="value">R$ 50,00</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Prazo de resgate</span>
+                        <span class="value">25/11/2026</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card2">
+                <div class="header">
+                    <img src="" alt="" class="">
+                    <h2>Banco Inter Prefixado 9,9%</h2>
+                </div>
+                <p class="subtitulo">por Banco Inter</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value">R$ 9.629,88</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value">9,90% a.a.</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Investimento mínimo</span>
+                        <span class="value">R$ 50,00</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Prazo de resgate</span>
+                        <span class="value">25/11/2026</span>
+                    </div>
+                </div>
+        
+                
+            </div>
+
+            <div class="card3">
+                <div class="header">
+                    <img src="" alt="" class="">
+                    <h2>Banco Inter Prefixado 9,9%</h2>
+                </div>
+                <p class="subtitulo">por Banco Inter</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value">R$ 9.629,88</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value">9,90% a.a.</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Investimento mínimo</span>
+                        <span class="value">R$ 50,00</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Prazo de resgate</span>
+                        <span class="value">25/11/2026</span>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+    </div>
+    
+   <!-- Seção de CDB -->
+<div class="paginacdb">
+    <section id="cdb">
+        <h1>CDB</h1>
+        <div class="card">
+            <div class="card1">
+                <div class="header">
+                    <h2>CDB Banco XP Prefixado 10,5%</h2>
+                </div>
+                <p class="subtitulo">por Banco XP</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value" id="retorno-xp">R$ 10.129,88</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value" id="rentabilidade-xp">10,50% a.a.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card2">
+                <div class="header">
+                    <h2>CDB Banco Itaú IPCA + 6,5%</h2>
+                </div>
+                <p class="subtitulo">por Banco Itaú</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value" id="retorno-itau">R$ 8.759,88</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value" id="rentabilidade-itau">IPCA + 6,50%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card3">
+                <div class="header">
+                    <h2>CDB Banco do Brasil Pós-fixado 100% do CDI</h2>
+                </div>
+                <p class="subtitulo">por Banco do Brasil</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value" id="retorno-bb">Variável (CDI)</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value" id="rentabilidade-bb">100% do CDI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- Seção de LCI -->
+<div class="paginalci">
+    <section id="lci">
+        <h1>LCI</h1>
+        <div class="card">
+            <div class="card1">
+                <div class="header">
+                    <h2>Banco XYZ Prefixado 10,5%</h2>
+                </div>
+                <p class="subtitulo">por Banco XYZ</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value" id="retorno-xyz">R$ 10.500,00</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value">10,50% a.a.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card2">
+                <div class="header">
+                    <h2>Banco ABC Pós-fixado CDI+1%</h2>
+                </div>
+                <p class="subtitulo">por Banco ABC</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value" id="retorno-abc">R$ 9.800,00</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value">CDI+1%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card3">
+                <div class="header">
+                    <h2>Banco DEF IPCA+2%</h2>
+                </div>
+                <p class="subtitulo">por Banco DEF</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value" id="retorno-def">R$ 11.000,00</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value">IPCA+2%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- Seção de LCA -->
+<div class="paginalca">
+    <section id="lca">
+        <h1>LCA</h1>
+        <div class="card">
+            <div class="card1">
+                <div class="header">
+                    <h2>LCA Banco do Brasil IPCA + 4%</h2>
+                </div>
+                <p class="subtitulo">por Banco do Brasil</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value" id="retorno-bb-lca">R$ 11.459,88</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value">IPCA + 4,00%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card2">
+                <div class="header">
+                    <h2>LCA Banco Itaú Prefixado 8,5%</h2>
+                </div>
+                <p class="subtitulo">por Banco Itaú</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value" id="retorno-itau-lca">R$ 10.859,88</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value">8,50% a.a.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card3">
+                <div class="header">
+                    <h2>LCA Santander Pós-fixado 92% do CDI</h2>
+                </div>
+                <p class="subtitulo">por Banco Santander</p>
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <span class="label">Expectativa de retorno</span>
+                        <span class="value" id="retorno-santander">R$ 10.100,00</span>
+                    </div>
+                    <div class="detalhe">
+                        <span class="label">Rentabilidade líquida ao ano</span>
+                        <span class="value">92% do CDI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+</div>
+
+<script>
+    function calcularRetorno() {
+        const valorInvestido = parseFloat(document.getElementById('valor-investido').value);
+        const aporteMensal = parseFloat(document.getElementById('aporte-mensal').value);
+        const tempoInvestimento = parseFloat(document.getElementById('tempo-investimento').value);
+        const jurosAnualXP = 0.105; // 10.5% para o Banco XP
+        const jurosAnualItau = 0.095; // Exemplo de 9.5% para o Banco Itaú
+        const jurosAnualBB = 0.092; // Exemplo de 9.2% para o Banco do Brasil
+        const jurosAnualXYZ = 0.105; // 10.5% para Banco XYZ
+        const jurosAnualABC = 0.09; // 9% para Banco ABC
+        const jurosAnualDEF = 0.11; // 11% para Banco DEF
+        const jurosAnualBBLCA = 0.08; // 8% para LCA Banco BB
+        const jurosAnualItaulca = 0.085; // 8.5% para LCA Banco Itaú
+        const jurosAnualSantander = 0.092; // 92% do CDI
+
+        // Fórmula de juros compostos com aportes mensais
+        const jurosMensalXP = jurosAnualXP / 12;
+        const jurosMensalItau = jurosAnualItau / 12;
+        const jurosMensalBB = jurosAnualBB / 12;
+        const jurosMensalXYZ = jurosAnualXYZ / 12;
+        const jurosMensalABC = jurosAnualABC / 12;
+        const jurosMensalDEF = jurosAnualDEF / 12;
+        const jurosMensalBBLCA = jurosAnualBBLCA / 12;
+        const jurosMensalItaulca = jurosAnualItaulca / 12;
+        const jurosMensalSantander = jurosAnualSantander / 12;
+        
+        const meses = tempoInvestimento * 12;
+        
+        // Cálculo do valor futuro para cada tipo de investimento
+        const valorFuturoXP = valorInvestido * Math.pow(1 + jurosMensalXP, meses) + aporteMensal * ((Math.pow(1 + jurosMensalXP, meses) - 1) / jurosMensalXP);
+        const valorFuturoItau = valorInvestido * Math.pow(1 + jurosMensalItau, meses) + aporteMensal * ((Math.pow(1 + jurosMensalItau, meses) - 1) / jurosMensalItau);
+        const valorFuturoBB = valorInvestido * Math.pow(1 + jurosMensalBB, meses) + aporteMensal * ((Math.pow(1 + jurosMensalBB, meses) - 1) / jurosMensalBB);
+
+        const valorFuturoXYZ = valorInvestido * Math.pow(1 + jurosMensalXYZ, meses) + aporteMensal * ((Math.pow(1 + jurosMensalXYZ, meses) - 1) / jurosMensalXYZ);
+        const valorFuturoABC = valorInvestido * Math.pow(1 + jurosMensalABC, meses) + aporteMensal * ((Math.pow(1 + jurosMensalABC, meses) - 1) / jurosMensalABC);
+        const valorFuturoDEF = valorInvestido * Math.pow(1 + jurosMensalDEF, meses) + aporteMensal * ((Math.pow(1 + jurosMensalDEF, meses) - 1) / jurosMensalDEF);
+
+        const valorFuturoBBLCA = valorInvestido * Math.pow(1 + jurosMensalBBLCA, meses) + aporteMensal * ((Math.pow(1 + jurosMensalBBLCA, meses) - 1) / jurosMensalBBLCA);
+        const valorFuturoItaulca = valorInvestido * Math.pow(1 + jurosMensalItaulca, meses) + aporteMensal * ((Math.pow(1 + jurosMensalItaulca, meses) - 1) / jurosMensalItaulca);
+        const valorFuturoSantander = valorInvestido * Math.pow(1 + jurosMensalSantander, meses) + aporteMensal * ((Math.pow(1 + jurosMensalSantander, meses) - 1) / jurosMensalSantander);
+
+        // Atualizando os valores dos retornos
+        document.getElementById('retorno-xp').textContent = `R$ ${valorFuturoXP.toFixed(2)}`;
+        document.getElementById('retorno-itau').textContent = `R$ ${valorFuturoItau.toFixed(2)}`;
+        document.getElementById('retorno-bb').textContent = `R$ ${valorFuturoBB.toFixed(2)}`;
+        
+        document.getElementById('retorno-xyz').textContent = `R$ ${valorFuturoXYZ.toFixed(2)}`;
+        document.getElementById('retorno-abc').textContent = `R$ ${valorFuturoABC.toFixed(2)}`;
+        document.getElementById('retorno-def').textContent = `R$ ${valorFuturoDEF.toFixed(2)}`;
+
+        document.getElementById('retorno-bb-lca').textContent = `R$ ${valorFuturoBBLCA.toFixed(2)}`;
+        document.getElementById('retorno-itau-lca').textContent = `R$ ${valorFuturoItaulca.toFixed(2)}`;
+        document.getElementById('retorno-santander').textContent = `R$ ${valorFuturoSantander.toFixed(2)}`;
+    }
+</script>

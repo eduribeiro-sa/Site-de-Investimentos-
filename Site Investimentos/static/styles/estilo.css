@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url('/static/assets/home.png');
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: black;
+    background-repeat: no-repeat;
+}
+
+.conteudo_index{
+    display: list-item;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+.titulo{
+    display: flex;
+    justify-content: center;
+    font-size: 80px;
+    font-family: 'Montserrat', sans-serif;
+    color:white;
+}
+.menu_nave a {
+    display: inline-flex;
+    text-decoration: none;
+    color: white;
+    font-family: 'Open-Sans', sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    padding-top: 50px;
+    padding-bottom: 200px;
+    margin: 20px;
+}
+.menu_nave{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.paginaguia{
+    font-family: 'MontSerrat', sans-serif;
+    color: white;
+}
+.paginaguia h1{
+  margin: 40px;
+  margin-left: 60px;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.paginaguia h2{
+  margin-left:75px;
+}
+
+.paginaguia p{
+  margin:8px;
+  margin-left: 100px;
+  font-size: 19px;
+  text-align: center;
+}
+.bloco_conteudo{
+  display: inline-flex;
+  margin-right: 70px;
+}
+
+.paginaguia h3{
+  margin:5px;
+  margin-left: 85px;
+}
+
+.bloco1 p, .bloco2 p, .bloco3 p {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.bloco1:hover p, .bloco2:hover p, .bloco3:hover p {
+  opacity: 1;
+  visibility: visible;
+}
+.bloco3 h3 {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3 ease;
+}
+
+.bloco3:hover h3 {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+.paginarendafixa{
+  color: white;
+  margin:45px;
+  margin-left: 50px;
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  justify-content: center;
+  
+}
+
+/* Estilo geral dos cards */
+.card1, .card2, .card3 {
+  
+  background-color: #e5dbdb;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  width: 300px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+  justify-content: center;
+}
+
+/* Header dos cards */
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+header h2 {
+  font-size: 12px;
+  margin: 0;
+}
+
+/* Subtítulo */
+.subtitulo {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* Detalhes do investimento */
+.detalhes {
+  margin-bottom: 20px;
+}
+
+.detalhe {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.label {
+  font-size: 12px;
+  color: #555;
+}
+
+.value {
+  font-size: 12px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Botões */
+.botao {
+  display: flex;
+  justify-content: flex-start;
+  justify-content:center;
+}
+
+.botao {
+  background-color: #363636;
+  color: white;
+  border: none;
+
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+.card{
+  display: inline-flex;
+  margin-left:310px;
+}
+.card1, .card2, .card3{
+  margin-left: 20px;
+  justify-content: center;
+}
+.slider-container1{
+  display: inline-flex;
+  margin:5px;
+  margin-left: 100px;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  position: relative;
+  color: white;
+  margin:40px;
+}
+
+.container .label {
+  font-size: 15px;
+  padding-left: 10px;
+  position: absolute;
+  top: 13px;
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+.input {
+  width: 200px;
+  height: 45px;
+  border: none;
+  outline: none;
+  padding: 0px 7px;
+  border-radius: 6px;
+  color: #363636;
+  font-size: 15px;
+  background-color: transparent;
+  box-shadow: 3px 3px 10px rgba(0,0,0,1),
+  -1px -1px 6px rgba(255, 255, 255, 0.4);
+}
+
+.input:focus {
+  border: 2px solid transparent;
+  color: #fff;
+  box-shadow: 3px 3px 10px rgba(0,0,0,1),
+  -1px -1px 6px rgba(255, 255, 255, 0.4),
+  inset 3px 3px 10px rgba(0,0,0,1),
+  inset -1px -1px 6px rgba(255, 255, 255, 0.4);
+}
+
+.container .input:valid ~ .label,
+.container .input:focus ~ .label {
+  transition: 0.3s;
+  padding-left: 2px;
+  transform: translateY(-35px);
+}
+
+.container .input:valid,
+.container .input:focus {
+  box-shadow: 3px 3px 10px rgba(0,0,0,1),
+  -1px -1px 6px rgba(255, 255, 255, 0.4),
+  inset 3px 3px 10px rgba(0,0,0,1),
+  inset -1px -1px 6px rgba(255, 255, 255, 0.4);
+}
+#valor-investido, 
+#aporte-mensal,
+#tempo-investimento{
+  width: 200px;
+  height: 45px;
+  border: none;
+  outline: none;
+  padding: 0px 7px;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 15px;
+  background-color: transparent;
+  box-shadow: 3px 3px 10px rgba(0,0,0,1),
+  -1px -1px 6px rgba(255, 255, 255, 0.4);
+}
